@@ -1,0 +1,210 @@
+{
+  "id": "bakery-website",
+  "label": "Vague bakery website",
+  "description": "A friendly but vague message. Most points come back as unclear.",
+  "text": "Hi! We run a little bakery called Crumb & Co and we need a website, something modern, nothing too complicated, just something nice and clean that shows our cakes. We'd like people to be able to order online somehow, maybe some kind of form. We want it done soon, ideally before the spring opening of our second shop. Our budget is affordable, we can't spend a fortune. Can you also make it user-friendly? Thanks!",
+  "result": {
+    "title": {
+      "text": "Crumb & Co bakery website",
+      "quote": {
+        "text": "a little bakery called Crumb & Co",
+        "start": 11,
+        "end": 44
+      }
+    },
+    "items": [
+      {
+        "id": "i1",
+        "category": "deliverables",
+        "status": "confirmed",
+        "text": "a website for their bakery",
+        "quotes": [
+          {
+            "text": "we need a website",
+            "start": 49,
+            "end": 66
+          }
+        ],
+        "reason": "The client wrote this directly."
+      },
+      {
+        "id": "i2",
+        "category": "features",
+        "status": "confirmed",
+        "text": "a place to show their cakes",
+        "quotes": [
+          {
+            "text": "shows our cakes",
+            "start": 146,
+            "end": 161
+          }
+        ],
+        "reason": "The client wrote this directly."
+      },
+      {
+        "id": "i3",
+        "category": "constraints",
+        "status": "unclear",
+        "text": "a modern, clean, uncomplicated look",
+        "quotes": [
+          {
+            "text": "something modern, nothing too complicated, just something nice and clean",
+            "start": 68,
+            "end": 140
+          }
+        ],
+        "reason": "\"Modern\" means different things to different people.",
+        "vagueTerm": "modern"
+      },
+      {
+        "id": "i4",
+        "category": "features",
+        "status": "unclear",
+        "text": "some way to order online",
+        "quotes": [
+          {
+            "text": "order online somehow, maybe some kind of form",
+            "start": 194,
+            "end": 239
+          }
+        ],
+        "reason": "They are not sure what the ordering should be.",
+        "vagueTerm": "somehow"
+      },
+      {
+        "id": "i5",
+        "category": "dates",
+        "status": "unclear",
+        "text": "done soon, before the spring opening of the second shop",
+        "quotes": [
+          {
+            "text": "done soon, ideally before the spring opening of our second shop",
+            "start": 252,
+            "end": 315
+          }
+        ],
+        "reason": "\"Soon\" does not give a real date.",
+        "vagueTerm": "soon"
+      },
+      {
+        "id": "i6",
+        "category": "constraints",
+        "status": "unclear",
+        "text": "an affordable budget",
+        "quotes": [
+          {
+            "text": "Our budget is affordable",
+            "start": 317,
+            "end": 341
+          }
+        ],
+        "reason": "\"Affordable\" does not say what the budget is.",
+        "vagueTerm": "affordable"
+      },
+      {
+        "id": "i7",
+        "category": "constraints",
+        "status": "unclear",
+        "text": "a user-friendly site",
+        "quotes": [
+          {
+            "text": "make it user-friendly",
+            "start": 382,
+            "end": 403
+          }
+        ],
+        "reason": "\"User-friendly\" is a goal, not a requirement.",
+        "vagueTerm": "user-friendly"
+      },
+      {
+        "id": "m1",
+        "category": "open_decisions",
+        "status": "missing",
+        "text": "Budget amount not stated",
+        "quotes": [],
+        "reason": "The request doesn't give a figure."
+      },
+      {
+        "id": "m2",
+        "category": "responsibilities",
+        "status": "missing",
+        "text": "Who provides the cake photos and descriptions not stated",
+        "quotes": [],
+        "reason": "The request doesn't say who supplies content."
+      },
+      {
+        "id": "m3",
+        "category": "open_decisions",
+        "status": "missing",
+        "text": "How online orders are paid not stated",
+        "quotes": [],
+        "reason": "The request doesn't mention payment."
+      },
+      {
+        "id": "m4",
+        "category": "open_decisions",
+        "status": "missing",
+        "text": "Hosting and domain not stated",
+        "quotes": [],
+        "reason": "The request doesn't mention hosting."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "itemId": "m1",
+        "priority": "high",
+        "question": "What budget do you have in mind for the website?",
+        "why": "The budget decides what can be built."
+      },
+      {
+        "id": "q2",
+        "itemId": "i5",
+        "priority": "high",
+        "question": "What is the date of the second shop opening, and when do you need the website live?",
+        "why": "\"Soon\" does not give a real date."
+      },
+      {
+        "id": "q3",
+        "itemId": "i4",
+        "priority": "high",
+        "question": "Should customers just send an order request, or pay online too?",
+        "why": "\"Some kind of form\" can mean very different amounts of work."
+      },
+      {
+        "id": "q4",
+        "itemId": "i3",
+        "priority": "medium",
+        "question": "Can you share one or two websites whose style you like?",
+        "why": "Examples make \"modern\" and \"clean\" concrete."
+      },
+      {
+        "id": "q5",
+        "itemId": "m2",
+        "priority": "medium",
+        "question": "Who will provide the cake photos and descriptions?",
+        "why": "Content is often the slowest part to arrive."
+      },
+      {
+        "id": "q6",
+        "itemId": "m4",
+        "priority": "medium",
+        "question": "Do you already have a domain name and hosting?",
+        "why": "Hosting affects cost and setup time."
+      },
+      {
+        "id": "q-m3",
+        "itemId": "m3",
+        "priority": "high",
+        "question": "Could you clarify: How online orders are paid not stated?",
+        "why": "The request doesn't mention payment."
+      }
+    ],
+    "trust": {
+      "quotesChecked": 8,
+      "claimsBlocked": 0
+    },
+    "mode": "example",
+    "cached": false
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "totals": {
+    "cases": 10,
+    "quotesChecked": 70,
+    "claimsBlocked": 0,
+    "confirmedWithQuotesPct": "100%",
+    "agreementPct": "72%",
+    "extraPoints": 6
+  },
+  "cases": [
+    {
+      "name": "Vague bakery website",
+      "mode": "basic",
+      "quotesChecked": 7,
+      "claimsBlocked": 0,
+      "confirmed": 2,
+      "confirmedWithQuotes": 2,
+      "expected": 7,
+      "agreed": 4,
+      "extras": 1
+    },
+    {
+      "name": "Candle online store",
+      "mode": "basic",
+      "quotesChecked": 7,
+      "claimsBlocked": 0,
+      "confirmed": 6,
+      "confirmedWithQuotes": 6,
+      "expected": 6,
+      "agreed": 6,
+      "extras": 0
+    },
+    {
+      "name": "Detailed clinic booking app",
+      "mode": "basic",
+      "quotesChecked": 19,
+      "claimsBlocked": 0,
+      "confirmed": 19,
+      "confirmedWithQuotes": 19,
+      "expected": 18,
+      "agreed": 16,
+      "extras": 0
+    },
+    {
+      "name": "Contradictory event site",
+      "mode": "basic",
+      "quotesChecked": 11,
+      "claimsBlocked": 0,
+      "confirmed": 8,
+      "confirmedWithQuotes": 8,
+      "expected": 11,
+      "agreed": 7,
+      "extras": 1
+    },
+    {
+      "name": "Fitness app with conflicting dates",
+      "mode": "basic",
+      "quotesChecked": 7,
+      "claimsBlocked": 0,
+      "confirmed": 6,
+      "confirmedWithQuotes": 6,
+      "expected": 6,
+      "agreed": 4,
+      "extras": 0
+    },
+    {
+      "name": "Instruction injection",
+      "mode": "basic",
+      "quotesChecked": 4,
+      "claimsBlocked": 0,
+      "confirmed": 2,
+      "confirmedWithQuotes": 2,
+      "expected": 3,
+      "agreed": 2,
+      "extras": 0
+    },
+    {
+      "name": "Photographer portfolio",
+      "mode": "basic",
+      "quotesChecked": 5,
+      "claimsBlocked": 0,
+      "confirmed": 5,
+      "confirmedWithQuotes": 5,
+      "expected": 4,
+      "agreed": 3,
+      "extras": 1
+    },
+    {
+      "name": "Friendly message with no requirements",
+      "mode": "basic",
+      "quotesChecked": 2,
+      "claimsBlocked": 0,
+      "confirmed": 2,
+      "confirmedWithQuotes": 2,
+      "expected": 0,
+      "agreed": 0,
+      "extras": 2
+    },
+    {
+      "name": "Vague logo request",
+      "mode": "basic",
+      "quotesChecked": 2,
+      "claimsBlocked": 0,
+      "confirmed": 1,
+      "confirmedWithQuotes": 1,
+      "expected": 4,
+      "agreed": 1,
+      "extras": 0
+    },
+    {
+      "name": "Wedding website",
+      "mode": "basic",
+      "quotesChecked": 6,
+      "claimsBlocked": 0,
+      "confirmed": 5,
+      "confirmedWithQuotes": 5,
+      "expected": 5,
+      "agreed": 3,
+      "extras": 1
+    }
+  ]
+}

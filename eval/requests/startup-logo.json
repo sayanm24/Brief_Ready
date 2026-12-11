@@ -1,0 +1,22 @@
+{
+  "name": "Vague logo request",
+  "text": "Need a logo for my new startup. Something cool and modern, you know, like Apple but friendlier. I need it quick, cheap if possible. Some colours I like are blue and green.",
+  "expected": [
+    {
+      "quote": "Need a logo for my new startup",
+      "status": "confirmed"
+    },
+    {
+      "quote": "cool and modern",
+      "status": "unclear"
+    },
+    {
+      "quote": "I need it quick, cheap if possible",
+      "status": "unclear"
+    },
+    {
+      "quote": "Some colours I like are blue and green",
+      "status": "unclear"
+    }
+  ]
+}

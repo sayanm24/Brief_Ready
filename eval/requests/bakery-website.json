@@ -1,0 +1,34 @@
+{
+  "name": "Vague bakery website",
+  "text": "Hi! We run a little bakery called Crumb & Co and we need a website, something modern, nothing too complicated, just something nice and clean that shows our cakes. We'd like people to be able to order online somehow, maybe some kind of form. We want it done soon, ideally before the spring opening of our second shop. Our budget is affordable, we can't spend a fortune. Can you also make it user-friendly? Thanks!",
+  "expected": [
+    {
+      "quote": "we need a website",
+      "status": "confirmed"
+    },
+    {
+      "quote": "shows our cakes",
+      "status": "confirmed"
+    },
+    {
+      "quote": "something modern, nothing too complicated, just something nice and clean",
+      "status": "unclear"
+    },
+    {
+      "quote": "order online somehow, maybe some kind of form",
+      "status": "unclear"
+    },
+    {
+      "quote": "done soon, ideally before the spring opening of our second shop",
+      "status": "unclear"
+    },
+    {
+      "quote": "Our budget is affordable",
+      "status": "unclear"
+    },
+    {
+      "quote": "make it user-friendly",
+      "status": "unclear"
+    }
+  ]
+}

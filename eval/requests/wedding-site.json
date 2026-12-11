@@ -1,0 +1,26 @@
+{
+  "name": "Wedding website",
+  "text": "We are getting married on 12 September and need a wedding website. Guests should be able to RSVP online and see the venue map. We need it live two months before the wedding. Our families will send the photos. The look should be romantic and elegant.",
+  "expected": [
+    {
+      "quote": "getting married on 12 September",
+      "status": "confirmed"
+    },
+    {
+      "quote": "need a wedding website",
+      "status": "confirmed"
+    },
+    {
+      "quote": "Guests should be able to RSVP online and see the venue map",
+      "status": "confirmed"
+    },
+    {
+      "quote": "Our families will send the photos",
+      "status": "confirmed"
+    },
+    {
+      "quote": "romantic and elegant",
+      "status": "unclear"
+    }
+  ]
+}

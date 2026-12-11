@@ -1,0 +1,257 @@
+{
+  "id": "event-site",
+  "label": "Contradictory event site",
+  "description": "The message gives two budgets and two dates. Both are kept side by side.",
+  "text": "Hi, we're organising the Harbour Food Festival and need a site to sell tickets and show the programme. Budget around $2,000 to start with, but the board just told me we can't go over $1,500 in total. The festival is on 14 June, though it might move to 21 June if the venue falls through. We need a ticket page, a schedule page and a map of the stalls. It has to look exciting and be live quickly. Mia from our team will write all the text. We haven't decided yet whether tickets are free or paid. Please also add a newsletter signup, our last site was far too slow and we lost visitors. Let me know what you need from us.",
+  "result": {
+    "title": {
+      "text": "Harbour Food Festival website",
+      "quote": {
+        "text": "the Harbour Food Festival",
+        "start": 21,
+        "end": 46
+      }
+    },
+    "items": [
+      {
+        "id": "i1",
+        "category": "deliverables",
+        "status": "confirmed",
+        "text": "a site to sell tickets and show the programme",
+        "quotes": [
+          {
+            "text": "need a site to sell tickets and show the programme",
+            "start": 51,
+            "end": 101
+          }
+        ],
+        "reason": "The client wrote this directly."
+      },
+      {
+        "id": "i2",
+        "category": "features",
+        "status": "confirmed",
+        "text": "a ticket page",
+        "quotes": [
+          {
+            "text": "a ticket page",
+            "start": 296,
+            "end": 309
+          }
+        ],
+        "reason": "The client wrote this directly."
+      },
+      {
+        "id": "i3",
+        "category": "features",
+        "status": "confirmed",
+        "text": "a schedule page",
+        "quotes": [
+          {
+            "text": "a schedule page",
+            "start": 311,
+            "end": 326
+          }
+        ],
+        "reason": "The client wrote this directly."
+      },
+      {
+        "id": "i4",
+        "category": "features",
+        "status": "confirmed",
+        "text": "a map of the stalls",
+        "quotes": [
+          {
+            "text": "a map of the stalls",
+            "start": 331,
+            "end": 350
+          }
+        ],
+        "reason": "The client wrote this directly."
+      },
+      {
+        "id": "i5",
+        "category": "features",
+        "status": "confirmed",
+        "text": "a newsletter signup",
+        "quotes": [
+          {
+            "text": "add a newsletter signup",
+            "start": 509,
+            "end": 532
+          }
+        ],
+        "reason": "The client wrote this directly."
+      },
+      {
+        "id": "i6",
+        "category": "constraints",
+        "status": "unclear",
+        "text": "the budget is given as both $2,000 and $1,500",
+        "quotes": [
+          {
+            "text": "Budget around $2,000 to start with",
+            "start": 103,
+            "end": 137
+          },
+          {
+            "text": "we can't go over $1,500 in total",
+            "start": 166,
+            "end": 198
+          }
+        ],
+        "reason": "Two different budget figures. The later one says $1,500 is the limit.",
+        "vagueTerm": "around"
+      },
+      {
+        "id": "i7",
+        "category": "dates",
+        "status": "unclear",
+        "text": "the festival is on 14 June, or possibly 21 June",
+        "quotes": [
+          {
+            "text": "The festival is on 14 June",
+            "start": 200,
+            "end": 226
+          },
+          {
+            "text": "it might move to 21 June if the venue falls through",
+            "start": 235,
+            "end": 286
+          }
+        ],
+        "reason": "Two dates are given and the second depends on the venue."
+      },
+      {
+        "id": "i8",
+        "category": "constraints",
+        "status": "unclear",
+        "text": "look exciting and be live quickly",
+        "quotes": [
+          {
+            "text": "look exciting and be live quickly",
+            "start": 362,
+            "end": 395
+          }
+        ],
+        "reason": "\"Exciting\" and \"quickly\" are not specific enough to build from.",
+        "vagueTerm": "quickly"
+      },
+      {
+        "id": "i9",
+        "category": "constraints",
+        "status": "unclear",
+        "text": "the last site was far too slow",
+        "quotes": [
+          {
+            "text": "our last site was far too slow and we lost visitors",
+            "start": 534,
+            "end": 585
+          }
+        ],
+        "reason": "They do not say how fast the new site must be."
+      },
+      {
+        "id": "i10",
+        "category": "responsibilities",
+        "status": "confirmed",
+        "text": "Mia writes all the text",
+        "quotes": [
+          {
+            "text": "Mia from our team will write all the text",
+            "start": 397,
+            "end": 438
+          }
+        ],
+        "reason": "The client wrote this directly."
+      },
+      {
+        "id": "i11",
+        "category": "open_decisions",
+        "status": "unclear",
+        "text": "tickets may be free or paid",
+        "quotes": [
+          {
+            "text": "We haven't decided yet whether tickets are free or paid",
+            "start": 440,
+            "end": 495
+          }
+        ],
+        "reason": "The client has not decided yet."
+      },
+      {
+        "id": "m1",
+        "category": "responsibilities",
+        "status": "missing",
+        "text": "Who provides photos and the list of stalls not stated",
+        "quotes": [],
+        "reason": "The request doesn't say who supplies these."
+      },
+      {
+        "id": "m2",
+        "category": "open_decisions",
+        "status": "missing",
+        "text": "Hosting and domain not stated",
+        "quotes": [],
+        "reason": "The request doesn't mention hosting."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "itemId": "i6",
+        "priority": "high",
+        "question": "Which budget is correct: $2,000 or the $1,500 limit from the board?",
+        "why": "The two figures conflict."
+      },
+      {
+        "id": "q2",
+        "itemId": "i7",
+        "priority": "high",
+        "question": "Is the festival on 14 June or 21 June, and when will the venue be confirmed?",
+        "why": "The two dates conflict."
+      },
+      {
+        "id": "q3",
+        "itemId": "i11",
+        "priority": "high",
+        "question": "Will tickets be free or paid?",
+        "why": "Paid tickets need payment handling."
+      },
+      {
+        "id": "q4",
+        "itemId": "i8",
+        "priority": "medium",
+        "question": "By what date do you need the site live?",
+        "why": "\"Quickly\" does not give a real date."
+      },
+      {
+        "id": "q5",
+        "itemId": "i9",
+        "priority": "medium",
+        "question": "How fast should the site load, or is there a site you want it to match?",
+        "why": "The old site was too slow, but the target is unclear."
+      },
+      {
+        "id": "q6",
+        "itemId": "m1",
+        "priority": "medium",
+        "question": "Who will send the stall list and photos?",
+        "why": "These are needed for the map and programme."
+      },
+      {
+        "id": "q7",
+        "itemId": "m2",
+        "priority": "low",
+        "question": "Do you already have a domain name and hosting?",
+        "why": "Hosting affects cost and setup time."
+      }
+    ],
+    "trust": {
+      "quotesChecked": 14,
+      "claimsBlocked": 0
+    },
+    "mode": "example",
+    "cached": false
+  }
+}
